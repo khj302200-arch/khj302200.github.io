@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Story | 김향자</title>
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Chiron+GoRound+TC&display=swap');
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Noto Sans KR','Segoe UI',Arial,sans-serif;
+background:#F6FFFB;
+color:#444;
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+background:#E8FBF5;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:24px 40px;
+border-bottom:1px solid #D7F2EA;
+z-index:100;
+}
+
+nav strong{
+color:#2F9C8F;
+letter-spacing:1px;
+position:relative;
+cursor:pointer;
+font-family:'Chiron GoRound TC','Noto Sans KR',sans-serif;
+}
+
+nav strong::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-4px;
+width:0%;
+height:1.6px;
+background:#8DE0C8;
+transition:width 0.3s ease;
+}
+
+nav strong:hover::after{
+width:100%;
+}
+
+nav a{
+text-decoration:none;
+margin-left:20px;
+color:#5F7D78;
+font-size:14px;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#2F9C8F;
+}
+
+/* HERO */
+
+.hero{
+height:60vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding-top:60px;
+background:linear-gradient(135deg,#E9FFF7,#FDF6FF);
+}
+
+.hero h1{
+font-size:48px;
+margin-bottom:10px;
+}
+
+.hero p{
+color:#777;
+font-size:18px;
+}
+
+/* SECTION */
+
+section{
+max-width:1100px;
+margin:auto;
+padding:80px 20px;
+}
+
+h2{
+text-align:center;
+margin-bottom:40px;
+color:#4F6F6A;
+}
+
+/* GRID */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+}
+
+/* CARD */
+
+.card{
+background:white;
+padding:20px;
+border-radius:16px;
+box-shadow:0 10px 25px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-6px);
+box-shadow:0 15px 35px rgba(0,0,0,0.08);
+}
+
+.card img{
+width:100%;
+border-radius:12px;
+margin-bottom:15px;
+}
+
+.card h3{
+margin:5px 0;
+color:#3FAF9F;
+}
+
+.card p{
+color:#666;
+font-size:14px;
+line-height:1.5;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:40px;
+background:#E8FBF5;
+color:#6F8A86;
+margin-top:60px;
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+<div><strong onclick="location.href='index2.html'">김향자</strong></div>
+
+<div>
+<a href="index2.html#about">About</a>
+<a href="index2.html#interests">Interests</a>
+<a href="travle2.html">Travel Story</a>
+<a href="index2.html#contact">Contact</a>
+</div>
+</nav>
+
+<div class="hero">
+<h1>Travel Story ✈️</h1>
+<p>여행 속에서 발견한 디자인과 영감의 순간들</p>
+</div>
+
+<section>
+
+<h2>여행 이야기</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="travel1.jpg">
+<h3>제주도 감성 여행</h3>
+<p>
+푸른 바다와 돌담길이 있는 제주에서
+자연의 색감과 여유로운 분위기 속에서
+많은 디자인 영감을 얻었습니다.
+</p>
+</div>
+
+<div class="card">
+<img src="travel2.jpg">
+<h3>도쿄 디자인 탐방</h3>
+<p>
+도쿄의 편집샵과 디자인 스튜디오를
+방문하며 최신 브랜드 디자인과
+공간 디자인 트렌드를 경험했습니다.
+</p>
+</div>
+
+<div class="card">
+<img src="travel3.jpg">
+<h3>유럽 미술관 여행</h3>
+<p>
+파리와 로마의 미술관을 방문하며
+고전 미술과 현대 디자인이
+어떻게 연결되는지 느낄 수 있었습니다.
+</p>
+</div>
+
+<div class="card">
+<img src="travel4.jpg">
+<h3>강릉 바다 산책</h3>
+<p>
+조용한 바다와 카페 거리에서
+사진을 찍고 스케치를 하며
+새로운 아이디어를 정리하는 시간을 보냈습니다.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Kim Hyangja | Travel Story</p>
+</footer>
+
+</body>
+</html>
